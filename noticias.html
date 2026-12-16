@@ -1,0 +1,406 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fifty Coffees - Noticias</title>
+<link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <!-- Menu de navegacion -->
+    <nav class="navbar navbar-expand-lg bg-light sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="bi bi-cup-hot-fill"></i> Fifty Coffees
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal"
+                aria-expanded="false"
+                aria-label="Abrir menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="tienda.html">Tienda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">Contacto</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="blog.html">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="noticias.html">Noticias</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Encabezado -->
+    <header class="bg-light text-center py-5">
+        <div class="container">
+            <h1 class="fw-bold">
+                <i class="bi bi-newspaper"></i> Noticias y novedades
+            </h1>
+            <p class="lead mb-0">
+                Mantente informado sobre Fifty Coffees.
+            </p>
+        </div>
+    </header>
+
+    <main class="container py-5">
+
+        <div class="row g-4">
+
+            <!-- Noticias y alertas -->
+            <section class="col-12 col-lg-8">
+
+                <h2 class="mb-4">Últimas novedades</h2>
+
+                <!-- Tabs dinamicos -->
+                <ul class="nav nav-tabs mb-4" role="tablist">
+
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active"
+                            data-bs-toggle="tab"
+                            data-bs-target="#todas"
+                            type="button" role="tab">
+                            <i class="bi bi-list-ul"></i> Todas
+                        </button>
+                    </li>
+
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link"
+                            data-bs-toggle="tab"
+                            data-bs-target="#exito"
+                            type="button" role="tab">
+                            <i class="bi bi-check-circle"></i> Éxito
+                        </button>
+                    </li>
+
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link"
+                            data-bs-toggle="tab"
+                            data-bs-target="#critico"
+                            type="button" role="tab">
+                            <i class="bi bi-exclamation-octagon"></i> Crítico
+                        </button>
+                    </li>
+
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link"
+                            data-bs-toggle="tab"
+                            data-bs-target="#aviso"
+                            type="button" role="tab">
+                            <i class="bi bi-info-circle"></i> Aviso
+                        </button>
+                    </li>
+
+                </ul>
+
+                <div class="tab-content">
+
+                    <!-- Todas las alertas -->
+                    <div class="tab-pane fade show active"
+                        id="todas" role="tabpanel">
+
+                        <div class="alert alert-success" role="alert">
+                            <h5 class="alert-heading">
+                                <i class="bi bi-check-circle-fill"></i>
+                                Nuevos cafés disponibles
+                            </h5>
+                            <p class="mb-0">
+                                Descubre nuestras nuevas especialidades:
+                                mocha, latte de vainilla y caramel macchiato.
+                            </p>
+                        </div>
+
+                        <div class="alert alert-danger" role="alert">
+                            <h5 class="alert-heading">
+                                <i class="bi bi-exclamation-octagon-fill"></i>
+                                Aviso importante
+                            </h5>
+                            <p class="mb-0">
+                                La disponibilidad de algunos productos
+                                puede variar según el stock.
+                            </p>
+                        </div>
+
+                        <div class="alert alert-warning" role="alert">
+                            <h5 class="alert-heading">
+                                <i class="bi bi-exclamation-triangle-fill"></i>
+                                Horarios de atención
+                            </h5>
+                            <p class="mb-0">
+                                Consulta nuestros horarios actualizados
+                                en la sección de contacto.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <!-- Categoria Exito -->
+                    <div class="tab-pane fade" id="exito" role="tabpanel">
+
+                        <div class="alert alert-success" role="alert">
+                            <h5 class="alert-heading">
+                                <i class="bi bi-check-circle-fill"></i>
+                                Nuevos cafés disponibles
+                            </h5>
+                            <p>
+                                Disfruta nuestras nuevas especialidades.
+                            </p>
+                            <a href="tienda.html" class="btn btn-success btn-sm">
+                                <i class="bi bi-bag"></i> Visitar tienda
+                            </a>
+                        </div>
+
+                    </div>
+
+                    <!-- Categoria Critico -->
+                    <div class="tab-pane fade" id="critico" role="tabpanel">
+
+                        <div class="alert alert-danger" role="alert">
+                            <h5 class="alert-heading">
+                                <i class="bi bi-exclamation-octagon-fill"></i>
+                                Disponibilidad de productos
+                            </h5>
+                            <p>
+                                Algunos productos pueden estar temporalmente
+                                agotados según la disponibilidad.
+                            </p>
+                            <a href="contacto.html" class="btn btn-danger btn-sm">
+                                <i class="bi bi-chat-dots"></i> Consultar
+                            </a>
+                        </div>
+
+                    </div>
+
+                    <!-- Categoria Aviso -->
+                    <div class="tab-pane fade" id="aviso" role="tabpanel">
+
+                        <div class="alert alert-warning" role="alert">
+                            <h5 class="alert-heading">
+                                <i class="bi bi-clock-fill"></i>
+                                Horarios de atención
+                            </h5>
+                            <p>
+                                Revisa nuestros horarios antes de visitarnos.
+                            </p>
+                            <a href="contacto.html" class="btn btn-dark btn-sm">
+                                <i class="bi bi-calendar-check"></i>
+                                Ver horarios
+                            </a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Accordion -->
+                <h2 class="mt-5 mb-4">Novedades frecuentes</h2>
+
+                <div class="accordion" id="accordionNoticias">
+
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button" type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#novedadUno"
+                                aria-expanded="true"
+                                aria-controls="novedadUno">
+                                <i class="bi bi-cup-hot me-2"></i>
+                                ¿Qué nuevos cafés tenemos?
+                            </button>
+                        </h3>
+
+                        <div id="novedadUno"
+                            class="accordion-collapse collapse show"
+                            data-bs-parent="#accordionNoticias">
+
+                            <div class="accordion-body">
+                                Contamos con mocha, latte de vainilla y
+                                caramel macchiato. Puedes conocer sus
+                                características y precios en nuestra tienda.
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed"
+                                type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#novedadDos"
+                                aria-expanded="false"
+                                aria-controls="novedadDos">
+                                <i class="bi bi-clock me-2"></i>
+                                ¿Cuáles son nuestros horarios?
+                            </button>
+                        </h3>
+
+                        <div id="novedadDos"
+                            class="accordion-collapse collapse"
+                            data-bs-parent="#accordionNoticias">
+
+                            <div class="accordion-body">
+                                Atendemos de lunes a viernes de 8:00 a. m.
+                                a 9:00 p. m., sábados de 9:00 a. m.
+                                a 9:00 p. m. y domingos de 9:00 a. m.
+                                a 6:00 p. m.
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed"
+                                type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#novedadTres"
+                                aria-expanded="false"
+                                aria-controls="novedadTres">
+                                <i class="bi bi-envelope me-2"></i>
+                                ¿Cómo puedo realizar una consulta?
+                            </button>
+                        </h3>
+
+                        <div id="novedadTres"
+                            class="accordion-collapse collapse"
+                            data-bs-parent="#accordionNoticias">
+
+                            <div class="accordion-body">
+                                Ingresa a nuestra sección de contacto
+                                y completa el formulario de consultas.
+
+                                <div class="mt-3">
+                                    <a href="contacto.html" class="btn btn-dark btn-sm">
+                                        <i class="bi bi-send"></i> Contactarnos
+                                    </a>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Barra lateral -->
+            <aside class="col-12 col-lg-4">
+
+                <div class="card shadow-sm mb-4">
+
+                    <img src="img/caramel.jpg"
+                        class="card-img-top img-fluid"
+                        alt="Caramel Macchiato">
+
+                    <div class="card-body">
+                        <span class="badge bg-success mb-2">
+                            Nuevo
+                        </span>
+
+                        <h3 class="h5">Descubre nuestras especialidades</h3>
+
+                        <p>
+                            Disfruta nuevas combinaciones de aromas
+                            y sabores en Fifty Coffees.
+                        </p>
+
+                        <a href="tienda.html" class="btn btn-dark">
+                            <i class="bi bi-bag"></i> Ver productos
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="card shadow-sm mb-4">
+
+                    <div class="card-header bg-dark text-white">
+                        <i class="bi bi-book"></i> Nuestro blog
+                    </div>
+
+                    <div class="card-body">
+                        <p>
+                            Aprende más sobre la preparación y las
+                            diferentes variedades de café.
+                        </p>
+
+                        <a href="blog.html" class="btn btn-outline-dark">
+                            <i class="bi bi-arrow-right-circle"></i>
+                            Visitar blog
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="card bg-light shadow-sm">
+
+                    <div class="card-body">
+                        <h3 class="h5">
+                            <i class="bi bi-chat-dots"></i>
+                            ¿Tienes alguna duda?
+                        </h3>
+
+                        <p>Estamos para ayudarte.</p>
+
+                        <a href="contacto.html" class="btn btn-dark">
+                            <i class="bi bi-envelope"></i> Contacto
+                        </a>
+                    </div>
+
+                </div>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+    <!-- Pie de pagina -->
+    <footer class="bg-dark text-white text-center py-4">
+        <div class="container">
+
+            <h2 class="h4">
+                <i class="bi bi-cup-hot-fill"></i> Fifty Coffees
+            </h2>
+
+            <p>Pasión por el café en cada taza.</p>
+
+            <div class="mb-3">
+                <a href="index.html" class="text-white text-decoration-none mx-2">Inicio</a>
+                <a href="nosotros.html" class="text-white text-decoration-none mx-2">Nosotros</a>
+                <a href="tienda.html" class="text-white text-decoration-none mx-2">Tienda</a>
+                <a href="contacto.html" class="text-white text-decoration-none mx-2">Contacto</a>
+            </div>
+
+            <small>&copy; 2026 Fifty Coffees. Proyecto académico.</small>
+
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

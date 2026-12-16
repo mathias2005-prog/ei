@@ -1,0 +1,288 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fifty Coffees - Blog</title>
+<link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <!-- Barra de navegación -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="bi bi-cup-hot-fill"></i> Fifty Coffees
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal"
+                aria-expanded="false"
+                aria-label="Abrir menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="tienda.html">Tienda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">Contacto</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="blog.html">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="noticias.html">Noticias</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Encabezado -->
+    <header class="bg-light text-center py-5">
+        <div class="container">
+            <h1 class="fw-bold">
+                <i class="bi bi-journal-richtext"></i> Nuestro blog
+            </h1>
+            <p class="lead mb-0">
+                Descubre historias, consejos y curiosidades del mundo del café.
+            </p>
+        </div>
+    </header>
+
+    <!-- Contenido principal -->
+    <main class="container py-5">
+        <div class="row g-4">
+
+            <!-- Artículos -->
+            <section class="col-12 col-lg-8">
+                <h2 class="mb-4">Artículos destacados</h2>
+
+                <!-- Artículo 1 -->
+                <article class="card mb-4 shadow-sm" id="preparacion">
+                    <div class="row g-0">
+                        <div class="col-md-5">
+                            <img src="img/cafe3.jpg"
+                                class="img-fluid rounded-start w-100 h-100 object-fit-cover"
+                                alt="Preparación artesanal de café">
+                        </div>
+
+                        <div class="col-md-7">
+                            <div class="card-body">
+                                <span class="badge text-bg-dark mb-2">Preparación</span>
+
+                                <h3 class="card-title h5">
+                                    El arte de preparar un buen café
+                                </h3>
+
+                                <p class="card-text">
+                                    Conoce los secretos para disfrutar una taza de café con un aroma y sabor equilibrados.
+                                </p>
+
+                                <button class="btn btn-dark btn-sm"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#articulo1"
+                                    aria-expanded="false"
+                                    aria-controls="articulo1">
+                                    <i class="bi bi-book"></i> Leer más
+                                </button>
+
+                                <div class="collapse mt-3" id="articulo1">
+                                    <p>
+                                        Utiliza granos frescos, agua de buena calidad y una molienda adecuada para tu método de preparación.
+                                        Controlar la temperatura y el tiempo de extracción ayuda a obtener mejores resultados.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Artículo 2 -->
+                <article class="card mb-4 shadow-sm" id="variedades">
+                    <div class="row g-0">
+                        <div class="col-md-5">
+                            <img src="img/americano.jpg"
+                                class="img-fluid rounded-start w-100 h-100 object-fit-cover"
+                                alt="Taza de café americano">
+                        </div>
+
+                        <div class="col-md-7">
+                            <div class="card-body">
+                                <span class="badge text-bg-secondary mb-2">Variedades</span>
+
+                                <h3 class="card-title h5">
+                                    Diferentes formas de disfrutar el café
+                                </h3>
+
+                                <p class="card-text">
+                                    Descubre las características que hacen especial a cada variedad de café.
+                                </p>
+
+                                <button class="btn btn-outline-dark btn-sm"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#articulo2"
+                                    aria-expanded="false"
+                                    aria-controls="articulo2">
+                                    <i class="bi bi-book"></i> Leer más
+                                </button>
+
+                                <div class="collapse mt-3" id="articulo2">
+                                    <p>
+                                        El espresso destaca por su intensidad, mientras que el americano ofrece un sabor más ligero.
+                                        El cappuccino y el latte combinan el café con leche para obtener una textura cremosa.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Artículo 3 -->
+                <article class="card mb-4 shadow-sm" id="especialidades">
+                    <div class="row g-0">
+                        <div class="col-md-5">
+                            <img src="img/mocha.jpg"
+                                class="img-fluid rounded-start w-100 h-100 object-fit-cover"
+                                alt="Taza de café mocha">
+                        </div>
+
+                        <div class="col-md-7">
+                            <div class="card-body">
+                                <span class="badge text-bg-success mb-2">Especialidades</span>
+
+                                <h3 class="card-title h5">
+                                    Café y chocolate: una combinación especial
+                                </h3>
+
+                                <p class="card-text">
+                                    Explora la combinación de sabores que convierte al mocha en una bebida irresistible.
+                                </p>
+
+                                <button class="btn btn-success btn-sm"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#articulo3"
+                                    aria-expanded="false"
+                                    aria-controls="articulo3">
+                                    <i class="bi bi-book"></i> Leer más
+                                </button>
+
+                                <div class="collapse mt-3" id="articulo3">
+                                    <p>
+                                        El mocha combina espresso, leche y chocolate.
+                                        Su equilibrio entre intensidad y dulzura permite disfrutar una experiencia diferente.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+            </section>
+
+            <!-- Barra lateral -->
+            <aside class="col-12 col-lg-4">
+
+                <div class="card shadow-sm mb-4">
+                    <div class="card-header bg-dark text-white">
+                        <i class="bi bi-list-ul"></i> Temas del blog
+                    </div>
+
+                    <div class="card-body d-grid gap-2">
+                        <a href="#preparacion" class="btn btn-outline-dark text-start">
+                            <i class="bi bi-cup-hot"></i> Preparación del café
+                        </a>
+
+                        <a href="#variedades" class="btn btn-outline-dark text-start">
+                            <i class="bi bi-grid"></i> Variedades de café
+                        </a>
+
+                        <a href="#especialidades" class="btn btn-outline-dark text-start">
+                            <i class="bi bi-stars"></i> Cafés especiales
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Información del equipo -->
+                <div class="card shadow-sm mb-4">
+                    <div class="card-body">
+                        <h2 class="h5">
+                            <i class="bi bi-people-fill"></i> Nuestro equipo
+                        </h2>
+
+                        <img src="img/cafe3.jpg"
+                            class="img-fluid rounded mb-3"
+                            alt="Preparación de café por nuestro equipo">
+
+                        <p>
+                            En Fifty Coffees compartimos nuestra pasión por el café, la preparación artesanal y las experiencias que acompañan cada taza.
+                        </p>
+
+                        <a href="nosotros.html" class="btn btn-dark">
+                            <i class="bi bi-person-lines-fill"></i> Conócenos
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Bloque promocional -->
+                <div class="card bg-light shadow-sm">
+                    <div class="card-body">
+                        <h2 class="h5">
+                            <i class="bi bi-bag"></i> Descubre nuestros cafés
+                        </h2>
+
+                        <p>
+                            Encuentra tu bebida favorita en nuestra tienda.
+                        </p>
+
+                        <a href="tienda.html" class="btn btn-outline-dark">
+                            <i class="bi bi-arrow-right-circle"></i> Visitar tienda
+                        </a>
+                    </div>
+                </div>
+
+            </aside>
+
+        </div>
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="bg-dark text-white text-center py-4">
+        <div class="container">
+            <h2 class="h4">
+                <i class="bi bi-cup-hot-fill"></i> Fifty Coffees
+            </h2>
+
+            <p>Pasión por el café en cada taza.</p>
+
+            <div class="mb-3">
+                <a href="index.html" class="text-white text-decoration-none mx-2">Inicio</a>
+                <a href="nosotros.html" class="text-white text-decoration-none mx-2">Nosotros</a>
+                <a href="tienda.html" class="text-white text-decoration-none mx-2">Tienda</a>
+                <a href="contacto.html" class="text-white text-decoration-none mx-2">Contacto</a>
+            </div>
+
+            <small>&copy; 2026 Fifty Coffees. Proyecto académico.</small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fifty Coffees - Inicio</title>
+<link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<header>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="bi bi-cup-hot-fill"></i> Fifty Coffees
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu"
+                aria-controls="menu"
+                aria-expanded="false"
+                aria-label="Abrir menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="tienda.html">Tienda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">Contacto</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="blog.html">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="noticias.html">Noticias</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<!-- Carrusel principal -->
+<div id="carruselCafe" class="carousel slide" data-bs-ride="carousel">
+
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carruselCafe"
+            data-bs-slide-to="0" class="active"
+            aria-current="true" aria-label="Imagen 1">
+        </button>
+
+        <button type="button" data-bs-target="#carruselCafe"
+            data-bs-slide-to="1" aria-label="Imagen 2">
+        </button>
+
+        <button type="button" data-bs-target="#carruselCafe"
+            data-bs-slide-to="2" aria-label="Imagen 3">
+        </button>
+    </div>
+
+    <div class="carousel-inner">
+
+        <div class="carousel-item active">
+            <img src="img/cafe1.jpg" class="d-block w-100"
+                alt="Ambiente de Fifty Coffees">
+        </div>
+
+        <div class="carousel-item">
+            <img src="img/cafe2.jpg" class="d-block w-100"
+                alt="Café artesanal con arte latte">
+        </div>
+
+        <div class="carousel-item">
+            <img src="img/cafe3.jpg" class="d-block w-100"
+                alt="Preparación artesanal del café">
+        </div>
+
+    </div>
+
+    <button class="carousel-control-prev" type="button"
+        data-bs-target="#carruselCafe" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"
+            aria-hidden="true"></span>
+        <span class="visually-hidden">Anterior</span>
+    </button>
+
+    <button class="carousel-control-next" type="button"
+        data-bs-target="#carruselCafe" data-bs-slide="next">
+        <span class="carousel-control-next-icon"
+            aria-hidden="true"></span>
+        <span class="visually-hidden">Siguiente</span>
+    </button>
+
+</div>
+<main class="container py-5">
+
+    <section class="text-center mb-5">
+        <h1 class="fw-bold">Bienvenidos a Fifty Coffees</h1>
+        <p class="lead">
+            Descubre el aroma, el sabor y la pasión
+            por el café en cada taza.
+        </p>
+        <a href="nosotros.html" class="btn btn-dark">
+            <i class="bi bi-cup-hot"></i> Conócenos
+        </a>
+    </section>
+
+    <section>
+        <h2 class="text-center mb-4">Descubre nuestra experiencia</h2>
+
+        <div class="row g-4">
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="img/cafe1.jpg"
+                         class="card-img-top img-fluid"
+                         alt="Ambiente de nuestra cafetería">
+                    <div class="card-body">
+                        <h3 class="card-title h5">
+                            Nuestra historia
+                        </h3>
+                        <p class="card-text">
+                            Conoce nuestra pasión por el café
+                            y los espacios que compartimos.
+                        </p>
+                        <a href="nosotros.html" class="btn btn-dark">
+                            <i class="bi bi-people"></i> Ver más
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="img/cafe2.jpg"
+                         class="card-img-top img-fluid"
+                         alt="Café preparado con arte latte">
+                    <div class="card-body">
+                        <h3 class="card-title h5">
+                            Nuestros cafés
+                        </h3>
+                        <p class="card-text">
+                            Explora nuestra selección de cafés
+                            y encuentra tu favorito.
+                        </p>
+                        <a href="tienda.html" class="btn btn-dark">
+                            <i class="bi bi-cart"></i> Ir a tienda
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="img/cafe3.jpg"
+                         class="card-img-top img-fluid"
+                         alt="Preparación artesanal del café">
+                    <div class="card-body">
+                        <h3 class="card-title h5">
+                            Cultura del café
+                        </h3>
+                        <p class="card-text">
+                            Descubre consejos, curiosidades
+                            y técnicas de preparación.
+                        </p>
+                        <a href="blog.html" class="btn btn-dark">
+                            <i class="bi bi-book"></i> Leer blog
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+</main>
+<footer class="bg-dark text-white py-4">
+    <div class="container text-center">
+
+        <h4>
+            <i class="bi bi-cup-hot-fill"></i>
+            Fifty Coffees
+        </h4>
+
+        <p>Pasión por el café en cada taza.</p>
+
+        <div class="mb-3">
+            <a href="index.html" class="text-white text-decoration-none mx-2">Inicio</a>
+            <a href="nosotros.html" class="text-white text-decoration-none mx-2">Nosotros</a>
+            <a href="tienda.html" class="text-white text-decoration-none mx-2">Tienda</a>
+            <a href="contacto.html" class="text-white text-decoration-none mx-2">Contacto</a>
+        </div>
+
+        <hr>
+
+        <p class="mb-0">
+            &copy; 2026 Fifty Coffees.
+            Todos los derechos reservados.
+        </p>
+
+    </div>
+</footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
